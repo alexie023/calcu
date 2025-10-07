@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(120deg, #2980b9, #6dd5fa);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.calculator-container {
+  text-align: center;
+  color: white;
+}
+
+h1 {
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 2px black;
+}
+
+.calculator {
+  background-color: #2c3e50;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  width: 320px;
+}
+
+.display {
+  background-color: #000;
+  color: #0f0;
+  font-size: 2rem;
+  text-align: right;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  height: 50px;
+  overflow-x: auto;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  font-size: 1.5rem;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background-color: #34495e;
+  color: white;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1abc9c;
+}
+
+.surname-button {
+  margin-top: 15px;
+  width: 100%;
+  background-color: #e67e22;
+  font-weight: bold;
+}
